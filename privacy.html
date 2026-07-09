@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prime: Legends Arena — Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { max-width: 44rem; margin: 0 auto; padding: 2rem 1.25rem 5rem;
+         font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  h1 { font-size: 1.7rem; margin-bottom: 0.25rem; }
+  h2 { font-size: 1.15rem; margin-top: 2.25rem; }
+  .sub { opacity: 0.6; margin-top: 0; }
+  table { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: 0.94rem; }
+  th, td { text-align: left; vertical-align: top; padding: 0.55rem 0.6rem;
+           border-bottom: 1px solid rgba(128,128,128,0.3); }
+  th { font-weight: 600; }
+  code { font-size: 0.9em; }
+  li { margin: 0.35rem 0; }
+</style>
+</head>
+<body>
+
+<h1>Privacy Policy</h1>
+<p class="sub">Prime: Legends Arena · Last updated 8 July 2026</p>
+
+<p>Prime: Legends Arena (“Prime”, “we”) is a football management game for iPhone and iPad,
+published by Ramazan Begen. This policy explains exactly what leaves your device, where it goes,
+and how long it stays there. It is written to be read, not to be survived.</p>
+
+<p><strong>The short version.</strong> Prime shows no advertising, contains no analytics,
+attribution or tracking SDK, and never asks for the advertising identifier. We do not sell or
+share your data, and we do not link it to anything you do in other companies’ apps or websites.
+We do not know your name, email address, phone number or location.</p>
+
+<h2>What we collect, and why</h2>
+
+<table>
+  <tr><th>Data</th><th>Why</th><th>Where it is stored</th></tr>
+  <tr>
+    <td><strong>A random player ID</strong> — a UUID created the first time you open Prime.
+        It is not Apple’s advertising identifier and not the identifier for vendor. It is not
+        derived from your device or your Apple Account.</td>
+    <td>To tell one squad from another in online play and on the leaderboard.</td>
+    <td>On your device, and on our server alongside anything you publish.</td>
+  </tr>
+  <tr>
+    <td><strong>The display name you choose.</strong></td>
+    <td>So opponents see who they played. Choose a nickname if you would rather not be
+        identifiable — nothing checks it, and nothing links it to your real identity.</td>
+    <td>Our server.</td>
+  </tr>
+  <tr>
+    <td><strong>Gameplay data</strong> — your squad, formation, tactics, training levels, coins
+        and match results.</td>
+    <td>Asynchronous player-versus-player: another player’s device needs your team in order to
+        play a match against it while you are offline.</td>
+    <td>Our server.</td>
+  </tr>
+  <tr>
+    <td><strong>The tactic or drill you speak or type</strong>, as text.</td>
+    <td>To work out what you meant and turn it into a game plan. See the next section.</td>
+    <td>Sent to our server and to OpenAI. Stored only in the case described below.</td>
+  </tr>
+</table>
+
+<p>We do not collect contacts, photos, health or fitness data, location, browsing or search
+history, purchase history, or crash and performance diagnostics.</p>
+
+<h2>Speaking your tactics</h2>
+
+<p>When you tap the microphone in Prime and speak, three separate things happen. It is worth
+being precise about them.</p>
+
+<ol>
+  <li><strong>Your voice is transcribed by Apple.</strong> Prime uses Apple’s Speech framework.
+      Depending on your device, language and settings, the audio may be sent to Apple’s servers
+      to be turned into text. This is Apple’s processing, governed by
+      <a href="https://www.apple.com/legal/privacy/">Apple’s Privacy Policy</a>. Prime never
+      receives, stores or uploads the audio recording itself.</li>
+  <li><strong>The resulting text is sent to Prime’s server</strong>, together with your random
+      player ID, your language, and the game plan currently in force.</li>
+  <li><strong>Prime’s server asks a language model what you meant.</strong> The text is sent to
+      OpenAI (model <code>gpt-4o-mini</code>) to be mapped onto the tactics the match engine can
+      actually run. OpenAI processes it as our data processor under their API terms and, per
+      those terms, does not use API content to train their models.</li>
+</ol>
+
+<p><strong>What we keep.</strong> By default the text of your instruction is <em>not</em> stored.
+We keep a short record of every classification — your random player ID, your language, whether it
+was a tactic or a drill, the name the model gave the plan, and how confident it was — so we can
+tell whether the feature works.</p>
+
+<p>There is exactly one exception. When you ask for something the match engine cannot do — a
+corner routine, man-marking, an offside trap — we store the text of that instruction alongside a
+label for the missing feature. That is the only way we learn which mechanic to build next. If you
+would rather this never happened, type your tactics instead of speaking them and avoid asking for
+features the game does not have; or write to us and we will delete what is linked to your player
+ID.</p>
+
+<h2>Who else sees it</h2>
+
+<ul>
+  <li><strong>Supabase</strong> hosts our database and server code, in the United States
+      (<code>us-east-1</code>). They process the data on our instructions and can see it only as
+      necessary to run the service.</li>
+  <li><strong>OpenAI</strong> receives the text of a spoken or typed instruction, as described
+      above. It receives no player ID, no display name, and no gameplay data.</li>
+  <li><strong>Apple</strong> may receive audio for speech recognition, and handles any purchase
+      you make. We never see your payment details.</li>
+</ul>
+
+<p>Our hosting provider records the IP address of requests to our server, as any web server does,
+for security and abuse prevention. We do not use those logs to build a profile of you and we do
+not join them to your gameplay data.</p>
+
+<h2>Playing on the same Wi-Fi</h2>
+
+<p>Prime can play a match against someone on your local network without the internet. In that
+mode the two devices talk directly to each other. Nothing goes to our server, and nothing leaves
+your network.</p>
+
+<h2>How long we keep it</h2>
+
+<ul>
+  <li>Gameplay data stays while your player ID is active, so your squad and record survive between
+      sessions.</li>
+  <li>Classification records are kept for 24 months, then deleted.</li>
+  <li>Stored instruction text (the exception above) is kept for 24 months, then deleted.</li>
+  <li>Deleting Prime from your device destroys the random player ID. It is not recoverable, and
+      neither is your progress — but the rows already on our server are then no longer connected
+      to any device.</li>
+</ul>
+
+<h2>Your choices</h2>
+
+<ul>
+  <li><strong>Do not speak.</strong> Every voice feature has a typed equivalent, and every drill
+      and tactic can be chosen from a list without writing anything at all.</li>
+  <li><strong>Revoke the microphone</strong> at any time in iOS Settings → Privacy &amp; Security →
+      Microphone (and Speech Recognition). Prime keeps working.</li>
+  <li><strong>Play offline.</strong> Single-player matches, training and the card game need no
+      network connection and send nothing.</li>
+  <li><strong>Ask us to delete your data.</strong> Email us your player ID — Prime shows it in
+      Settings — and we will delete everything linked to it. We will not ask you to prove who you
+      are, because we have no idea who you are.</li>
+</ul>
+
+<p>Depending on where you live you may have rights of access, correction, deletion, restriction,
+objection and portability (for example under the GDPR or the CCPA). Prime holds almost nothing
+that identifies you, but we will honour any such request against your player ID. We do not sell
+personal information, and we have never done so.</p>
+
+<h2>Children</h2>
+
+<p>Prime is not directed at children under 13, and we do not knowingly collect data from them.
+If you believe a child has provided us with data, write to us and we will remove it.</p>
+
+<h2>Changes</h2>
+
+<p>If we change what we collect, we will update this page and change the date at the top before
+the change ships in the app. Material changes will also be described in the App Store release
+notes.</p>
+
+<h2>Contact</h2>
+
+<p>Ramazan Begen · <a href="mailto:ebegen51@gmail.com">ebegen51@gmail.com</a></p>
+
+</body>
+</html>
