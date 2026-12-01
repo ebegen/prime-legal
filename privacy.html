@@ -22,14 +22,15 @@
 <body>
 
 <h1>Privacy Policy</h1>
-<p class="sub">Prime: Legends Arena · Last updated 8 July 2026</p>
+<p class="sub">Prime: Legends Arena · Last updated 30 November 2026</p>
 
 <p>Prime: Legends Arena (“Prime”, “we”) is a football management game for iPhone and iPad,
 published by Ramazan Begen. This policy explains exactly what leaves your device, where it goes,
 and how long it stays there. It is written to be read, not to be survived.</p>
 
-<p><strong>The short version.</strong> Prime shows no advertising, contains no analytics,
-attribution or tracking SDK, and never asks for the advertising identifier. We do not sell or
+<p><strong>The short version.</strong> Prime shows no advertising, contains no third-party
+analytics, attribution or tracking SDK, and never asks for the advertising identifier. We keep a
+little first-party usage data of our own (below) on our server. We do not sell or
 share your data, and we do not link it to anything you do in other companies’ apps or websites.
 We do not know your name, email address, phone number or location.</p>
 
@@ -62,10 +63,30 @@ We do not know your name, email address, phone number or location.</p>
     <td>To work out what you meant and turn it into a game plan. See the next section.</td>
     <td>Sent to our server and to OpenAI. Stored only in the case described below.</td>
   </tr>
+  <tr>
+    <td><strong>Usage events</strong> — that the app was opened, and that a match finished
+        (which mode, win/draw/loss), with the app version.</td>
+    <td>To see whether players come back and which modes they play, so we can improve the game
+        and judge our own advertising by whether the players it brings actually stay.</td>
+    <td>Our server, linked to your random player ID.</td>
+  </tr>
+  <tr>
+    <td><strong>Purchases</strong> — product, price, currency and Apple’s transaction ID.</td>
+    <td>A revenue ledger, and to check that what you bought was delivered.</td>
+    <td>Our server, linked to your random player ID. Apple handles payment; we never see your
+        payment details.</td>
+  </tr>
+  <tr>
+    <td><strong>Apple Ads attribution</strong> — if you installed Prime after tapping one of our
+        ads in the App Store, Apple tells us which of our campaigns and keywords it was (Apple’s
+        AdServices framework). It needs no advertising identifier and no tracking permission.</td>
+    <td>To know which of our ads are worth paying for.</td>
+    <td>Our server, linked to your random player ID.</td>
+  </tr>
 </table>
 
 <p>We do not collect contacts, photos, health or fitness data, location, browsing or search
-history, purchase history, or crash and performance diagnostics.</p>
+history, or crash and performance diagnostics.</p>
 
 <h2>Speaking your tactics</h2>
 
@@ -107,7 +128,9 @@ ID.</p>
   <li><strong>OpenAI</strong> receives the text of a spoken or typed instruction, as described
       above. It receives no player ID, no display name, and no gameplay data.</li>
   <li><strong>Apple</strong> may receive audio for speech recognition, and handles any purchase
-      you make. We never see your payment details.</li>
+      you make. We never see your payment details. If you came from one of our App Store ads, our
+      server sends Apple the one-time attribution token your device produced, and Apple answers
+      with the campaign and keyword ids.</li>
 </ul>
 
 <p>Our hosting provider records the IP address of requests to our server, as any web server does,
